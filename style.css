@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    color: #111;
+    font-family: "Segoe UI", Arial, sans-serif;
+    overflow: hidden;
+}
+
+.main {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+.left {
+    height: 100%;
+    width: 60%;
+    background-color: rgb(255, 203, 5);
+    padding: 50px;
+}
+
+.right {
+    height: 100%;
+    width: 40%;
+    background-color: #FBE8B5;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin-bottom: 80px;
+}
+
+.left h5 {
+    font-size: 15px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.left h1 {
+    font-size: 110px;
+    font-weight: 800;
+    letter-spacing: -3px;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.left p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.left h3 {
+    font-size: 18px;
+}
+
+.pikachu {
+    position: absolute;
+    top: 50%;
+    left: 60%;
+    width: 480px;
+    transform: translate(-39%, -50%);
+}
+.menu-icon {
+    position: absolute;
+    top: 35px;
+    right: 40px;
+    width: 35px;
+    height: 35px;
+    color: black;
+}
+.circle {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background-color: #f5d99b;
+    border-radius: 50%;
+}
